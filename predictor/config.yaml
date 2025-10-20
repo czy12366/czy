@@ -1,0 +1,6 @@
+# Basic configuration for the prediction tool
+numbers_range: 49
+draw_size: 6
+special_range: 10
+# Optional remote CSV url for latest draws (leave blank to stay offline by default)
+update_url: ""
