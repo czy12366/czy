@@ -1,0 +1,5 @@
+{
+  "smoothing_alpha_default": 0.1,
+  "decay_lambda_default": 0.05,
+  "seed_default": 42
+}

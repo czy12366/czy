@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+
+# PyInstaller
+build/
+dist/
+
+# Editor
+.vscode/
+.idea/
+
+# Results (runtime)
+# Outputs are written to the user data directory, not the repo.
+/home/engine/project/predictor/__pycache__/
